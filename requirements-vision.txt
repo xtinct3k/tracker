@@ -1,0 +1,7 @@
+gdown==7.0.1
+numpy==2.5.5
+opencv-python==5.1.0.95
+scipy==1.18.1
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.253
